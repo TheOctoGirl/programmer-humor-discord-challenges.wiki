@@ -1,3 +1,5 @@
+* Show the help\
+`python main.py -h`
 * Create a file with the name example.py and use randomly generated data\
 `python main.py -f example.py -example`
 * Create a file with a custom 3d array\
